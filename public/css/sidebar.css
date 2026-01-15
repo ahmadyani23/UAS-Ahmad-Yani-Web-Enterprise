@@ -1,0 +1,106 @@
+/* Sidebar CSS */
+.sp-sidebar {
+    position: fixed;
+    left: -250px;
+    top: 0;
+    width: 250px;
+    height: 100vh;
+    background: #272E49;
+    transition: left 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.sp-sidebar.active {
+    left: 0;
+}
+
+.sp-sidebar-header {
+    padding: 30px 20px 25px 20px;
+}
+
+.sp-sidebar-title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    text-align: left;
+}
+
+.sp-sidebar-menu {
+    list-style: none;
+    padding: 20px 15px;
+    margin: 0;
+}
+
+.sp-menu-item {
+    margin-bottom: 15px;
+}
+
+.sp-menu-link {
+    display: block;
+    padding: 14px 20px;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    background: transparent;
+}
+
+.sp-menu-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.sp-menu-link.active {
+    background: rgba(58, 75, 174, 0.3);
+    color: #ffffff;
+    border-color: rgba(58, 75, 174, 0.5);
+}
+
+.sp-submenu {
+    list-style: none;
+    padding-left: 0;
+    margin: 12px 0 0 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.sp-submenu.show {
+    max-height: 200px;
+}
+
+.sp-submenu-item {
+    margin-bottom: 10px;
+}
+
+.sp-submenu-link {
+    display: block;
+    padding: 12px 20px;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    text-align: center;
+    background: transparent;
+}
+
+.sp-submenu-link:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.sp-submenu-link.active {
+    background: rgba(58, 75, 174, 0.3);
+    color: #ffffff;
+    border-color: rgba(58, 75, 174, 0.5);
+}

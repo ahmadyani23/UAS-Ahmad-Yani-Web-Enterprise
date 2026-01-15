@@ -1,0 +1,132 @@
+/* Login Page Specific CSS */
+.link-text {
+    color: #1abc9c;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.link-text:hover {
+    color: #16a085;
+}
+
+.forgot-password-link {
+    text-align: right;
+    margin-top: -8px;
+    margin-bottom: 18px;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 15px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+}
+
+/* Modal Forgot Password - Inside Auth Card */
+.forgot-password-modal {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(40, 50, 90, 0.98);
+    border-radius: 0 0 15px 15px;
+    padding: 30px 35px 35px 35px;
+    transform: translateY(100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 10;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.forgot-password-modal.show {
+    transform: translateY(0);
+}
+
+.auth-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.modal-header {
+    text-align: center;
+    font-size: 19px;
+    margin-bottom: 12px;
+    position: relative;
+}
+
+.modal-title {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 0;
+    margin-top: 0;
+    padding: 0 30px;
+    display: block;
+    width: 100%;
+}
+
+.modal-description {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    line-height: 1.6;
+    padding: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 22px;
+    cursor: pointer;
+    padding: 0;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 11;
+}
+
+.modal-close:hover {
+    color: #ffffff;
+}
+
+.small-logo-modal {
+    display: none;
+}
+
+/* White Input untuk Modal */
+.forgot-password-modal .form-control {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    color: #333333;
+}
+
+.forgot-password-modal .form-control::placeholder {
+    color: #999999;
+}
+
+.forgot-password-modal .form-control:focus {
+    background: #ffffff;
+    border-color: #1abc9c;
+    color: #333333;
+}
+
+.forgot-password-modal .input-icon svg path {
+    fill: #666666;
+}
+
+.main-content {
+    transition: opacity 0.3s ease;
+}
+
+.main-content.blur {
+    opacity: 0.3;
+    pointer-events: none;
+}   

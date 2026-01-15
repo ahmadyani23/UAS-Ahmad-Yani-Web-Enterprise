@@ -1,0 +1,352 @@
+/* Jurnal Page CSS */
+.sp-jurnal-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.sp-jurnal-title {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 500;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Main Container */
+.sp-jurnal-main-container {
+    background: #252849;
+    border-radius: 20px;
+    padding: 30px;
+    min-height: 500px;
+}
+
+/* Filter Row */
+.sp-filter-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+}
+
+.sp-view-filter-dropdown {
+    background: #363A5E;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    min-width: 120px;
+    justify-content: space-between;
+}
+
+.sp-view-filter-dropdown svg {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.sp-view-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    right: 0;
+    background: #363A5E;
+    border-radius: 8px;
+    display: none;
+    overflow: hidden;
+    z-index: 100;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.sp-view-dropdown-menu.show {
+    display: block;
+}
+
+.sp-view-dropdown-item {
+    padding: 10px 20px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sp-view-dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #FFFFFF;
+}
+
+/* View Content */
+.sp-view-content {
+    display: none;
+}
+
+.sp-view-content.active {
+    display: block;
+}
+
+/* Journal Grid */
+.sp-jurnal-grid {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 30px;
+}
+
+/* Journal Cards Wrapper */
+.sp-jurnal-cards-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Journal Card */
+.sp-jurnal-card {
+    background: #363A5E;
+    border-radius: 12px;
+    padding: 15px 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sp-jurnal-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.sp-jurnal-date {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 11px;
+    margin: 0 0 12px 0;
+    text-align: center;
+}
+
+.sp-jurnal-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.sp-stat-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    flex: 1;
+}
+
+.sp-stat-emoji {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255, 193, 7, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.sp-stat-emoji.moon {
+    background: rgba(175, 85, 121, 0.2);
+}
+
+.sp-stat-emoji.star {
+    background: rgba(255, 193, 7, 0.2);
+}
+
+.sp-stat-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.sp-stat-label {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 9px;
+    margin: 0 0 3px 0;
+    line-height: 1.3;
+    font-weight: 400;
+}
+
+.sp-stat-value {
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 500;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Chart Section */
+.sp-chart-section {
+    background: #363A5E;
+    border-radius: 16px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sp-chart-header-jurnal {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.sp-chart-date-badge {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 8px 15px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.sp-chart-date-badge svg {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.sp-chart-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.sp-chart-title-jurnal {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 0 15px 0;
+}
+
+.sp-chart-container-jurnal {
+    flex: 1;
+    min-height: 350px;
+    position: relative;
+}
+
+/* Weekly Card */
+.sp-weekly-card {
+    background: #363A5E;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.sp-weekly-date {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    margin: 0 0 25px 0;
+    text-align: center;
+    font-weight: 400;
+}
+
+.sp-weekly-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.sp-weekly-stat-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sp-weekly-stat-item.user-stat {
+    grid-column: 1 / -1;
+}
+
+.sp-weekly-stat-emoji {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 193, 7, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.sp-weekly-stat-emoji.moon {
+    background: rgba(175, 85, 121, 0.2);
+}
+
+.sp-weekly-stat-emoji.star {
+    background: rgba(255, 193, 7, 0.2);
+}
+
+.sp-weekly-stat-emoji.sleep {
+    background: rgba(100, 181, 246, 0.2);
+}
+
+.sp-weekly-stat-emoji.wake {
+    background: rgba(255, 167, 38, 0.2);
+}
+
+.sp-weekly-stat-info {
+    flex: 1;
+}
+
+.sp-weekly-stat-label {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 10px;
+    margin: 0 0 3px 0;
+    line-height: 1.3;
+    font-weight: 400;
+}
+
+.sp-weekly-stat-value {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .sp-jurnal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sp-jurnal-cards-wrapper {
+        order: 2;
+    }
+
+    .sp-chart-section {
+        order: 1;
+    }
+
+    .sp-weekly-card {
+        order: 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .sp-jurnal-main-container {
+        padding: 20px;
+    }
+
+    .sp-jurnal-stats {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .sp-stat-item {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .sp-weekly-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sp-weekly-stat-item.user-stat {
+        grid-column: auto;
+    }
+}

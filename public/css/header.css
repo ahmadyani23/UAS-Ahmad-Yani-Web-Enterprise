@@ -1,0 +1,170 @@
+/* Header CSS */
+.sp-header {
+    background: #1E2140;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    transition: margin-left 0.3s ease;
+}
+
+.sp-header.shifted {
+    margin-left: 250px;
+}
+
+.sp-burger-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 8px;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sp-burger-btn:hover {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.sp-logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sp-logo-img {
+    width: 45px;
+    height: 45px;
+}
+
+.sp-logo-text {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Search Wrapper */
+.sp-search-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.sp-search-icon {
+    position: absolute;
+    left: 15px;
+    color: rgba(255, 255, 255, 0.4);
+    pointer-events: none;
+}
+
+.sp-search-input {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    padding: 12px 20px 12px 45px;
+    color: #ffffff;
+    font-size: 14px;
+    width: 300px;
+    transition: all 0.3s ease;
+}
+
+.sp-search-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.sp-search-input:focus {
+    outline: none;
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+/* User Dropdown */
+.sp-user-dropdown {
+    position: relative;
+}
+
+.sp-user-btn {
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.sp-user-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.sp-user-name {
+    color: #ffffff;
+    font-size: 14px;
+    margin: 0;
+    font-weight: 400;
+}
+
+.sp-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background: #2A2D4A;
+    border-radius: 10px;
+    min-width: 180px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    display: none;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sp-dropdown-menu.show {
+    display: block;
+}
+
+.sp-dropdown-item {
+    display: block;
+    padding: 12px 20px;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.sp-dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .sp-search-wrapper {
+        display: none;
+    }
+
+    .sp-user-name {
+        display: none;
+    }
+
+    .sp-header {
+        padding: 15px 20px;
+    }
+}
