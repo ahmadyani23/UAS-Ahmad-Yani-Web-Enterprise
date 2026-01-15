@@ -22,6 +22,7 @@
             <div class="sp-view-dropdown-menu" id="viewDropdownMenu">
                 <div class="sp-view-dropdown-item" onclick="switchView('daily', event)">Daily</div>
                 <div class="sp-view-dropdown-item" onclick="switchView('weekly', event)">Weekly</div>
+                <div class="sp-view-dropdown-item" onclick="switchView('monthly', event)">Monthly</div>
             </div>
         </div>
     </div>
@@ -196,6 +197,127 @@
             </div>
         </div>
     </div>
+
+    <!-- Monthly View -->
+    <div class="sp-view-content" id="monthlyView">
+        <div class="sp-jurnal-grid">
+            <!-- Left Side: Monthly Cards -->
+            <div class="sp-monthly-cards-wrapper">
+                <!-- Juni 2023 Card -->
+                <div class="sp-monthly-card">
+                    <p class="sp-monthly-date">Juni 2023</p>
+                    <div class="sp-monthly-stats-grid">
+                        <div class="sp-monthly-stat-row">
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji moon">🌙</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Average<br>Durasi tidur</p>
+                                    <h4 class="sp-monthly-stat-value">8 jam 2 menit</h4>
+                                </div>
+                            </div>
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji star">⭐</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Total<br>Durasi tidur</p>
+                                    <h4 class="sp-monthly-stat-value">60 jam 51 menit</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sp-monthly-stat-row">
+                            <div class="sp-monthly-stat-item user-stat">
+                                <div class="sp-monthly-stat-emoji">😊</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">User</p>
+                                    <h4 class="sp-monthly-stat-value">5000</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sp-monthly-stat-row">
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji sleep">😴</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Average<br>Mulai tidur</p>
+                                    <h4 class="sp-monthly-stat-value">21:58</h4>
+                                </div>
+                            </div>
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji wake">😊</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Average<br>Bangun tidur</p>
+                                    <h4 class="sp-monthly-stat-value">07:10</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mei 2023 Card -->
+                <div class="sp-monthly-card">
+                    <p class="sp-monthly-date">Mei 2023</p>
+                    <div class="sp-monthly-stats-grid">
+                        <div class="sp-monthly-stat-row">
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji moon">🌙</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Average<br>Durasi tidur</p>
+                                    <h4 class="sp-monthly-stat-value">7 jam 35 menit</h4>
+                                </div>
+                            </div>
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji star">⭐</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Total<br>Durasi tidur</p>
+                                    <h4 class="sp-monthly-stat-value">63 jam 18 menit</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sp-monthly-stat-row">
+                            <div class="sp-monthly-stat-item user-stat">
+                                <div class="sp-monthly-stat-emoji">😊</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">User</p>
+                                    <h4 class="sp-monthly-stat-value">8000</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sp-monthly-stat-row">
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji sleep">😴</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Average<br>Mulai tidur</p>
+                                    <h4 class="sp-monthly-stat-value">22:48</h4>
+                                </div>
+                            </div>
+                            <div class="sp-monthly-stat-item">
+                                <div class="sp-monthly-stat-emoji wake">😊</div>
+                                <div class="sp-monthly-stat-info">
+                                    <p class="sp-monthly-stat-label">Average<br>Bangun tidur</p>
+                                    <h4 class="sp-monthly-stat-value">06:40</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Chart Section -->
+            <div class="sp-chart-section">
+                <div class="sp-chart-header-jurnal">
+                    <div class="sp-chart-date-badge">
+                        <span>Juni 2023</span>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="sp-chart-content">
+                    <div class="sp-chart-container-jurnal">
+                        <canvas id="usersChartMonthly"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
 @endsection
 
@@ -302,6 +424,55 @@ new Chart(weeklyCtx, {
             backgroundColor: '#AF5579',
             borderRadius: 6,
             barThickness: 45
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: { display: false }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                max: 10,
+                ticks: {
+                    stepSize: 2,
+                    callback: function(value) { return value + 'j'; },
+                    color: 'rgba(255, 255, 255, 0.4)',
+                    font: { size: 11 }
+                },
+                grid: {
+                    color: 'rgba(255, 255, 255, 0.05)',
+                    drawBorder: false
+                }
+            },
+            x: {
+                ticks: {
+                    color: 'rgba(255, 255, 255, 0.5)',
+                    font: { size: 11 }
+                },
+                grid: {
+                    display: false,
+                    drawBorder: false
+                }
+            }
+        }
+    }
+});
+
+// Monthly Users Chart - Bar Chart
+const monthlyCtx = document.getElementById('usersChartMonthly').getContext('2d');
+new Chart(monthlyCtx, {
+    type: 'bar',
+    data: {
+        labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+        datasets: [{
+            label: 'Hours',
+            data: [4, 5, 7, 6],
+            backgroundColor: '#AF5579',
+            borderRadius: 6,
+            barThickness: 55
         }]
     },
     options: {
